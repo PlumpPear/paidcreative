@@ -1405,11 +1405,30 @@ body {
 
 .blog-body table {
   width: 100%;
-  min-width: 560px;
+  min-width: 640px;
   border-collapse: collapse;
   font-size: 0.9375rem;
   line-height: 1.5;
   text-align: left;
+}
+
+.blog-body .blog-table-small {
+  min-width: 0;
+}
+
+.blog-figure {
+  margin: 1.5rem 0;
+}
+
+.blog-figure img {
+  width: 100%;
+  height: auto;
+}
+
+.blog-figure figcaption {
+  margin-top: 0.625rem;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
 }
 
 .blog-body th,

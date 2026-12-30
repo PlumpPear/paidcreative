@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { agenciesPost as post, formatDate, SITE_URL } from "../posts";
 
@@ -58,27 +59,29 @@ type Agency = {
   site: string;
   /** Table cells */
   bestFor: string;
-  published: string;
+  media: string;
+  clients: string;
   /** Entry body */
   what: React.ReactNode;
   proof: React.ReactNode;
   lookElsewhere: string;
 };
 
-// Every fact below comes from the agency's own website, checked December 2026.
+// Facts come from each agency's own website unless a link says otherwise.
 const agencies: Agency[] = [
   {
     id: "paid-creative",
     name: "Paid Creative (that’s us)",
     site: "/about",
-    bestFor: "Men’s lifestyle brands that want brand and sales from the same ads",
-    published: "8 and 9 figure brands",
+    bestFor: "Lifestyle brands with large paid budgets",
+    media: "Yes",
+    clients: "BlueChew, The Perfect Jean, Poncho",
     what: (
       <>
-        We do creative strategy, ad production, and media buying for men’s
-        lifestyle brands. Before this, we were the client: we helped build{" "}
-        <Link href="/birddogs">birddogs</Link> from $0 to $50M in annual revenue
-        in five years, bootstrapped and without an agency.
+        We do creative strategy, ad production, and media buying. Before this, we
+        were the client: we helped build <Link href="/birddogs">birddogs</Link>{" "}
+        from $0 to $50M in annual revenue in five years, bootstrapped and without
+        an agency.
       </>
     ),
     proof: (
@@ -87,28 +90,28 @@ const agencies: Agency[] = [
         took the same direct response discipline to primetime TV. For{" "}
         <Link href="/bluechew">BlueChew</Link>, we delivered 15 finished comedy
         ads in the first month, and three became top 10 conversion drivers in the
-        account. For <Link href="/the-perfect-jean">The Perfect Jean</Link>, we
-        run creative quality across a roster that has included 24+ agencies.
+        account.
       </>
     ),
     lookElsewhere:
-      "you don’t sell to men, you’re early stage, or you want one agency to run email, SEO, and Amazon too. We take a limited number of clients and we’re not a full-service shop.",
+      "you’re early stage, or you want one agency to run email, SEO, and Amazon too. We take a limited number of clients and we’re not a full-service shop.",
   },
   {
     id: "raindrop",
     name: "Raindrop",
     site: "https://raindrop.agency/",
-    bestFor: "A big campaign idea for DTC and retail",
-    published: "None published",
-    what: "An independent agency in San Diego that covers brand development, design, strategy, video, and websites for DTC, retail, and tech companies.",
+    bestFor: "Launching a brand with one big idea",
+    media: "Not listed",
+    clients: "Dr. Squatch, Native, Grüns",
+    what: "An independent San Diego agency that handles brand design, campaigns, video, and websites. It can build the identity and the ads that launch it.",
     proof: (
       <>
-        Best known for Dr. Squatch. Raindrop says the brand was doing about $3
-        million a year when they started and that the work led to{" "}
+        Raindrop says Dr. Squatch was doing about $3 million a year when they
+        started and that the work led to{" "}
         <a href="https://raindrop.agency/dr-squatch/">
           hundreds of millions in sales
         </a>
-        . It also lists Native and Grüns as clients.
+        .
       </>
     ),
     lookElsewhere:
@@ -118,104 +121,177 @@ const agencies: Agency[] = [
     id: "harmon-brothers",
     name: "Harmon Brothers",
     site: "https://www.harmonbrothers.com/",
-    bestFor: "One long-form hero ad that explains the product",
-    published: "None published",
+    bestFor: "A funny hero ad that explains the product",
+    media: "Not listed",
+    clients: "Squatty Potty, Purple, Lume",
     what: "A Provo, Utah studio that says it makes “ads that brand and sell.” If your product needs a demo and a laugh before people get it, this is the style you’re picturing.",
-    proof:
-      "Its client list includes Squatty Potty, Purple, Lume, Poop-Pourri, and Camp Chef. The agency says its ads have driven over $1 billion in sales.",
+    proof: (
+      <>
+        The agency says its ads have driven over $1 billion in sales. For Sash
+        Bag, it reports an{" "}
+        <a href="https://harmonbrothers.com/sash-bag-case-study/">
+          18% lower cost per acquisition
+        </a>
+        .
+      </>
+    ),
     lookElsewhere:
-      "you already have a hero ad that works and need dozens of new concepts each month to support it.",
+      "your brand is understated, or you already have a hero ad and need dozens of new concepts each month.",
   },
   {
     id: "quirk-creative",
     name: "Quirk Creative",
     site: "https://findyourquirk.com/",
-    bestFor: "Video and TV commercials made in-house",
-    published: "None published",
-    what: "A woman-owned agency in New York and Paris. Directors, strategists, creatives, and editors sit in-house, and it offers creative validation as well as production.",
-    proof:
-      "Named clients and projects include Blue Apron, Lume, Lovevery, Ruggable, and Blueland. One client, Basic Research, credits a Quirk campaign with a 228% increase in sessions per spot.",
-    lookElsewhere:
-      "you want one partner to own your media accounts. Media buying isn’t among the services on its homepage.",
+    bestFor: "DTC brands moving into TV and streaming",
+    media: "Not listed",
+    clients: "Ruggable, Blueland, Blue Apron",
+    what: "A woman-owned agency in New York and Paris. Directors, strategists, creatives, and editors sit in-house, and it tests creative ideas as well as producing them.",
+    proof: (
+      <>
+        Its brief for Serenity Kids is a good example of doing both: grow
+        household awareness{" "}
+        <a href="https://findyourquirk.com/work/serenity-power-to-the-littles">
+          while driving short-term sales
+        </a>
+        . Another client, Basic Research, credits a Quirk campaign with 228% more
+        site sessions per spot.
+      </>
+    ),
+    lookElsewhere: "you want the same partner to run your media accounts.",
   },
   {
-    id: "chamber-media",
-    name: "Chamber Media",
-    site: "https://chamber.media/",
-    bestFor: "Growing ecommerce brands that want creative and media together",
-    published: "About $5K–10K a month minimum",
-    what: "A Lehi, Utah agency that puts performance creative, production, growth strategy, and ad buying under one roof. It says it’s set up for 7 to 9 figure ecommerce brands.",
-    proof:
-      "It reports $1B+ in tracked client revenue and 300,000+ ads produced, and names MRCOOL, Tuft & Needle, and Fabletics as clients. It’s also the only agency here that publishes a starting price.",
+    id: "mischief",
+    name: "Mischief @ No Fixed Address",
+    site: "https://mischiefusa.com/work",
+    bestFor: "Getting people to talk about your brand",
+    media: "Through a sister agency",
+    clients: "eos, Coors Light, Goldfish",
+    what: "A Brooklyn creative agency known for ideas that earn press as well as paid views. This is the most brand-led pick on the list.",
+    proof: (
+      <>
+        Adweek named it 2025 U.S. Agency of the Year. It{" "}
+        <a href="https://www.adweek.com/agencies/mischief-no-fixed-address-adweek-2025-us-agency-of-the-year/">
+          reported
+        </a>{" "}
+        that Mischief’s JCPenney work lifted consideration 16.4% and store
+        traffic 3%, and that a Coors Light campaign sold 1.8 million cases.
+      </>
+    ),
+    lookElsewhere: "you need a steady flow of Meta and TikTok ads to test.",
+  },
+  {
+    id: "marketing-architects",
+    name: "Marketing Architects",
+    site: "https://www.marketingarchitects.com/",
+    bestFor: "Adding TV once digital starts to flatten",
+    media: "Yes, TV and streaming",
+    clients: "Joybird, Sur La Table, gorjana",
+    what: "A Minneapolis agency that does TV strategy, creative, buying, and measurement. Clients pay for media, with the other work included.",
+    proof: (
+      <>
+        Furniture brand Joybird’s first national TV campaign brought{" "}
+        <a href="https://www.marketingarchitects.com/case-studies/tv-spots/joybird">
+          16,000+ orders and a 7–10x return on ad spend
+        </a>{" "}
+        in year one, according to the agency.
+      </>
+    ),
     lookElsewhere:
-      "you need deep retail media or shopper marketing support. Its pitch is built around ecommerce.",
+      "you need social ads, or you can’t commit a TV-sized budget. It says client media costs start around $200,000.",
+  },
+  {
+    id: "ready-set",
+    name: "Ready Set",
+    site: "https://www.readyset.co",
+    bestFor: "Testing a high volume of social ads",
+    media: "Yes",
+    clients: "Allbirds, AG1, Birdies",
+    what: "A performance creative agency that runs strategy, production, and media in one workflow, from UGC to broadcast. It’s the most performance-led pick here.",
+    proof: (
+      <>
+        Footwear brand Birdies finished{" "}
+        <a href="https://www.readyset.co/birdies-case-study">
+          57% over its revenue plan
+        </a>{" "}
+        in peak season while sticking to strict brand guidelines, according to
+        the agency.
+      </>
+    ),
+    lookElsewhere:
+      "you need a brand platform first, or you spend less than about $250K a month. That’s who Ready Set says it’s built for.",
+  },
+  {
+    id: "zambezi",
+    name: "Zambezi",
+    site: "https://www.zmbz.com/work",
+    bestFor: "Food, sports, and outdoor brands that want one team",
+    media: "Yes",
+    clients: "Liquid I.V., Traeger, TaylorMade",
+    what: "A Los Angeles-area agency with creative, production, and media buying under one roof. That setup makes it easier to plan brand and sales work together.",
+    proof:
+      "The client list is a strong match for consumer goods, and also includes Quest Nutrition and The Honest Company. We didn’t find sales results on its site, so ask for them.",
+    lookElsewhere: "you want to see published numbers before you take a call.",
+  },
+  {
+    id: "wpromote",
+    name: "Wpromote and Giant Spoon",
+    site: "https://www.wpromote.com/",
+    bestFor: "Larger brands combining several agencies into one",
+    media: "Yes",
+    clients: "Athletic Brewing, Spindrift, Vuori",
+    what: "Wpromote is a performance media agency. In late 2025 it acquired Giant Spoon, a brand creative shop, to offer both under one company.",
+    proof: (
+      <>
+        Its{" "}
+        <a href="https://www.wpromote.com/case-studies/petivity/">
+          case study for Petivity
+        </a>
+        , a pet care brand, measures both sides of the work: a Meta brand lift
+        study and return on ad spend.
+      </>
+    ),
+    lookElsewhere:
+      "you’re a smaller brand, or you want a team that has worked together for years. This pairing is still new.",
   },
   {
     id: "vaynermedia",
     name: "VaynerMedia",
     site: "https://www.vaynermedia.com/",
     bestFor: "Global consumer goods companies",
-    published: "None published",
-    what: "A global agency with offices across North America, Europe, and Asia-Pacific. Services span creative, media, strategy, PR, commerce, influencer, and analytics.",
-    proof:
-      "Its homepage shows a long list of household names, including PepsiCo, Mondelez, Diageo, Duracell, and Anheuser-Busch. It doesn’t show client sales results there, so ask for them.",
+    media: "Yes",
+    clients: "PepsiCo, Mondelez, Diageo",
+    what: "A global, social-first agency with offices across North America, Europe, and Asia-Pacific. It covers creative, media, influencer, and commerce.",
+    proof: (
+      <>
+        For Mug Root Beer, it reports{" "}
+        <a href="https://vaynermedia.com/case_study/mug-root-beer-case-study-reviving-an-icon/">
+          more than 1 billion social impressions
+        </a>{" "}
+        in the first quarter and says the work contributed to double-digit sales
+        growth against its main competitor.
+      </>
+    ),
     lookElsewhere:
-      "you’re a founder-led brand that wants senior people working on the account every day. Ask who your actual team would be.",
-  },
-  {
-    id: "tinuiti",
-    name: "Tinuiti",
-    site: "https://tinuiti.com/",
-    bestFor: "Media across Amazon, retail media, and streaming",
-    published: "None published",
-    what: "An independent, full-funnel media agency covering Amazon, retail media, TV, social, search, and creative. It reports 1,000+ employees and $4B in digital media under management.",
-    proof:
-      "Consumer goods clients include poppi, Liquid I.V., OLLY, CHOMPS, and e.l.f. Cosmetics. It reports 91% total sales growth for poppi.",
-    lookElsewhere:
-      "creative is your bottleneck. Tinuiti makes ads, but it describes itself as a media agency first.",
-  },
-  {
-    id: "power-digital",
-    name: "Power Digital",
-    site: "https://powerdigitalmarketing.com/divisions/cpg/",
-    bestFor: "CPG brands that want one team for every channel",
-    published: "None published",
-    what: "A privately held growth agency with a dedicated CPG division. Services include paid media, Amazon, SEO, email and SMS, creative, and marketing mix modeling.",
-    proof:
-      "It says 300+ consumer brands trust it, and shows Hershey, Colgate, Liquid Death, Graza, and The Honest Company on its CPG page.",
-    lookElsewhere:
-      "you only need one thing done extremely well. A specialist will usually be a cleaner fit.",
-  },
-  {
-    id: "darkroom",
-    name: "Darkroom",
-    site: "https://www.darkroomagency.com/",
-    bestFor: "Brands selling on their own site, Amazon, and in retail",
-    published: "Typically $10M–$500M in revenue",
-    what: "A growth agency with a 150+ person team across paid media, performance creative, retention, Amazon, and web development.",
-    proof:
-      "It reports 290% Amazon net revenue growth for Laundry Sauce and 123% Amazon growth for Everlane. Olipop and Crate & Barrel are also clients.",
-    lookElsewhere:
-      "you sell in one channel or do less than about $5M a year. Darkroom says so itself, which we respect.",
+      "you’re a founder-led brand that wants senior people on the account every day. Ask who your actual team would be.",
   },
 ];
 
 const faqs = [
   {
     q: "What is the best agency for both brand and performance marketing?",
-    a: "It depends on your size and your bottleneck. For men’s lifestyle brands, we’d put ourselves forward. For a big campaign idea, start with Raindrop or Harmon Brothers. For global consumer goods companies, look at VaynerMedia. For retail media and Amazon, look at Tinuiti or Power Digital.",
+    a: "It depends on your size and what’s holding you back. For lifestyle brands with large paid budgets, we’d put ourselves forward. For a launch or hero campaign, start with Raindrop or Harmon Brothers. For TV, look at Marketing Architects or Quirk Creative. For global consumer goods companies, look at VaynerMedia.",
   },
   {
     q: "What’s the difference between brand and performance marketing?",
-    a: "Brand marketing makes people remember and prefer you before they’re ready to buy. Performance marketing gets people to act now, and is judged on measurable results like cost per acquisition. The same ad can help with both, but you should know which job comes first.",
+    a: "Brand marketing makes people remember and prefer you before they’re ready to buy. Performance marketing gets people to act now, and is judged on measurable results like cost per acquisition. One ad can help with both, but you should know which job comes first.",
   },
   {
-    q: "How should a consumer goods brand split its budget between brand and performance?",
-    a: "Binet and Field’s research points to about 60% brand and 40% sales activation. Treat it as a reference point, since the right split changes with your category and stage. A young DTC brand will usually lean more on performance at first.",
+    q: "How much of my budget should go to brand?",
+    a: "There’s no proven number. As a starting point, we’d put 20% to 35% toward brand at a young DTC company, 30% to 50% once you’re past about $50M in revenue, and 50% to 60% at a large, established consumer goods company. Then run your own tests and adjust.",
   },
   {
     q: "How much does an agency like this cost?",
-    a: "Most don’t publish prices. Of the nine here, only Chamber Media gives a starting figure, at around $5K to $10K a month. Ask every agency to separate its fee, production costs, and ad spend so you can compare quotes fairly.",
+    a: "Few agencies publish prices. Two on this list give a guide: Ready Set says creative partnerships start at $15,000 a month, and Marketing Architects says client media costs run from $200,000 to several million dollars. Ask every agency to separate its fee, production costs, and ad spend so you can compare quotes fairly.",
   },
   {
     q: "Should I hire one agency or several?",
@@ -262,31 +338,35 @@ export default function AgenciesPost() {
             you what every ad sold, but the ads could belong to anyone.
           </p>
           <p>
-            This guide covers nine agencies that aim to do both. We’ve been on
-            each side of the table: we built a consumer brand ourselves, and we
-            now oversee a roster of outside agencies for a client.
+            This guide covers ten agencies that work on both, plus what the
+            research says about how to balance the two. We’ve seen this from both
+            sides: we built a consumer brand ourselves before we started an
+            agency.
           </p>
 
           <h2 id="short-answer">The short answer</h2>
           <ul>
             <li>
-              <strong>Men’s lifestyle brands:</strong>{" "}
-              Paid Creative
+              <strong>Lifestyle brands with large paid budgets:</strong> Paid
+              Creative
             </li>
             <li>
-              <strong>One big campaign or hero ad:</strong> Raindrop, Harmon
-              Brothers, or Quirk Creative
+              <strong>A launch or hero campaign:</strong> Raindrop or Harmon
+              Brothers
             </li>
             <li>
-              <strong>Growing ecommerce brands:</strong> Chamber Media or
-              Darkroom
+              <strong>TV and streaming:</strong> Quirk Creative or Marketing
+              Architects
             </li>
             <li>
-              <strong>Amazon, retail media, and many channels:</strong> Tinuiti
-              or Power Digital
+              <strong>Getting talked about:</strong> Mischief
             </li>
             <li>
-              <strong>Global consumer goods companies:</strong> VaynerMedia
+              <strong>High-volume social testing:</strong> Ready Set
+            </li>
+            <li>
+              <strong>One team for everything:</strong> Zambezi, Wpromote and
+              Giant Spoon, or VaynerMedia for global companies
             </li>
           </ul>
 
@@ -294,73 +374,208 @@ export default function AgenciesPost() {
           <p>
             Consumer goods are easy to copy. Someone can match your fabric, your
             formula, or your price. It’s much harder to match being the brand
-            people think of first. The research backs this up:
+            people think of first. But brand spend can be wasted too. Here’s what
+            the evidence says on each side.
+          </p>
+
+          <h3>Performance alone can fool you</h3>
+          <ul>
+            <li>
+              <strong>Reported returns can be wrong.</strong> eBay’s standard
+              analysis said its paid search ads returned over 1,400%. When
+              researchers ran a controlled experiment,{" "}
+              <a href="https://faculty.haas.berkeley.edu/stadelis/BNT_ECMA_rev.pdf">
+                the real return was -63%
+              </a>
+              . Many of those shoppers were coming anyway.
+            </li>
+            <li>
+              <strong>Adidas learned this the hard way.</strong> Its global media
+              director said the company was putting{" "}
+              <a href="https://www.adpulp.com/media-expert-simon-peel-helps-get-adidas-on-the-right-page">
+                77% of its budget into performance
+              </a>{" "}
+              and 23% into brand, even though brand advertising was driving most
+              of its sales.
+            </li>
+            <li>
+              <strong>Mixing the two tends to pay off.</strong> WARC found that
+              brands get{" "}
+              <a href="https://www.thecurrent.com/opinion-david-tiltman-marketing-equation-revenue-warc">
+                25% to 100% more revenue return
+              </a>{" "}
+              from a combined approach than a performance-led one. WARC’s research
+              partners sell marketing services, so read it with that in mind.
+            </li>
+          </ul>
+
+          <h3>But brand spend isn’t automatically good</h3>
+          <ul>
+            <li>
+              <strong>Big brands often overspend.</strong> A peer-reviewed study of
+              TV ads for 288 consumer goods brands found that{" "}
+              <a href="https://www.gwern.net/doc/economics/advertising/2021-shapiro.pdf">
+                more than 80% were losing money on their last dollars of spend
+              </a>
+              .
+            </li>
+            <li>
+              <strong>Ads that don’t sell now rarely sell later.</strong> In 55
+              year-long TV tests, ads that lifted sales in year one had roughly
+              double that impact once the next two years were counted. Ads that
+              did nothing in year one{" "}
+              <a href="https://ideas.repec.org/a/inm/ormksc/v14y1995i3_supplementpg133-g140.html">
+                did nothing after that either
+              </a>
+              . “It’s building the brand” isn’t an excuse for an ad that isn’t
+              working.
+            </li>
+          </ul>
+
+          <h3>What lift tests show for DTC brands</h3>
+          <p>
+            Measurement company Haus published results from{" "}
+            <a href="https://www.haus.io/blog/the-meta-report-lessons-from-640-haus-incrementality-experiments">
+              640 Meta lift tests
+            </a>
+            . Compared with ads optimized for purchases, upper-funnel campaigns:
           </p>
           <ul>
             <li>
-              <strong>Creative does the most work.</strong> A study of nearly 450
-              consumer packaged goods campaigns found that creative drives{" "}
-              <a href="https://www.circana.com/post/brand-loyalty-impact-on-sales">
-                49% of the incremental sales from advertising
-              </a>
-              . Brand factors, such as loyalty and market share, drive another
-              21%.
+              Returned 46% less on the brand’s own site during the test, but only
+              22% less once later sales were counted.
             </li>
             <li>
-              <strong>Mixing beats performance alone.</strong> WARC reports that
-              moving from a performance-focused approach to a balanced one can
-              lift revenue ROI from advertising{" "}
-              <a href="https://www.warc.com/content/article/the-multiplier-effect-a-cmos-guide-to-brand-building-in-the-performance-era/en-gb/158613">
-                by 25% to 100%
-              </a>
-              .
+              Got more of their impact from new customers: 81%, compared with
+              67%.
             </li>
             <li>
-              <strong>Brand deserves a real budget.</strong> Les Binet and Peter
-              Field’s analysis of 996 campaigns suggests an ideal split of{" "}
-              <a href="https://www.alexmurrell.co.uk/summaries/les-binet-and-peter-field-the-long-and-the-short-of-it">
-                around 60% brand building and 40% sales activation
-              </a>
-              .
+              Had a much bigger effect on sales elsewhere, such as Amazon and
+              retail: a 138% lift on top of site sales, compared with 46%.
             </li>
           </ul>
           <p>
-            There’s a fair counterargument. Binet himself has warned against{" "}
-            <a href="https://www.marketingweek.com/les-binet-brand-performance/">
-              pushing brand and performance at the same time
+            So if you only sell on your own site, upper-funnel ads are harder to
+            justify. If you’re also on Amazon or in stores, judging them on site
+            sales alone will undersell them. One caution: these campaigns were
+            tested on much smaller budgets.
+          </p>
+
+          <h3>So what’s the right split?</h3>
+          <p>
+            You’ll often hear 60% brand and 40% performance. That comes from Les
+            Binet and Peter Field, who studied campaigns entered for advertising
+            awards. It’s an average, and their own{" "}
+            <a href="https://downloads.ctfassets.net/ptzdhtf6t0jg/7hlC0oHJIdCqATrkrKINKT/246b2755a78a7872b8e75389aab5203f/Effectiveness_In_Context.pdf">
+              later research
+            </a>{" "}
+            shows how much it moves. For a brand new launch, the best split was
+            closer to 35% brand and 65% performance. For online brands
+            overall, it was 74% brand.
+          </p>
+          <p>
+            The authors also say their sample leans toward campaigns that
+            succeeded. Marketing professor Byron Sharp has called the 60/40 rule{" "}
+            <a href="https://marketingscience.info/prof-byron-sharp-skewers-binet-tells-marketers-to-sack-agencies-preaching-share-of-voice">
+              “terrible, very misleading.”
+            </a> We think 60% is too much for most young brands. Here’s where we’d
+            start:
+          </p>
+          <div
+            className="blog-table-wrap"
+            tabIndex={0}
+            role="region"
+            aria-label="Suggested starting split"
+          >
+            <table className="blog-table-small">
+              <thead>
+                <tr>
+                  <th scope="col">Your stage</th>
+                  <th scope="col">Brand</th>
+                  <th scope="col">Performance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Young DTC brand</th>
+                  <td>20–35%</td>
+                  <td>65–80%</td>
+                </tr>
+                <tr>
+                  <th scope="row">$50M+ in revenue</th>
+                  <td>30–50%</td>
+                  <td>50–70%</td>
+                </tr>
+                <tr>
+                  <th scope="row">Large, established brand</th>
+                  <td>50–60%</td>
+                  <td>40–50%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            These ranges are our judgment, not a proven formula. Lean higher if
+            you sell in retail or on Amazon, and lower if you only sell on your own
+            site.
+          </p>
+
+          <h3>How to find your own number</h3>
+          <ol>
+            <li>
+              Pause branded search and retargeting in a few regions. See how many
+              sales you actually lose.
+            </li>
+            <li>
+              Move 10% to 15% of your budget into broad, brand-led ads in some
+              regions and not others.
+            </li>
+            <li>
+              Run it for at least a quarter, and keep measuring after it ends.
+            </li>
+            <li>
+              Count new customers, Amazon, and retail sales, not only the ROAS on
+              your site.
+            </li>
+            <li>
+              If nothing moves in the short term, fix the ads before you add
+              money.
+            </li>
+          </ol>
+          <p>
+            That last step matters most. A study of nearly 450 consumer goods
+            campaigns found that the creative itself drives{" "}
+            <a href="https://www.circana.com/post/brand-loyalty-impact-on-sales">
+              49% of the incremental sales from advertising
             </a>
-            . Our experience is that one ad can do both, if it’s entertaining
-            enough to remember and clear enough to buy from. But it’s hard, and
-            most ads that try end up doing neither. That’s why the agency you
-            pick matters.
+            . The split matters less than whether the ads are any good. The best
+            ones do both jobs: entertaining enough to remember, and clear enough
+            to buy from.
           </p>
 
           <h2 id="how-we-chose">How we chose</h2>
-          <p>
-            We started with agencies known for consumer and DTC work, then read each one’s own website in December 2026. To be
-            included, an agency needed to:
-          </p>
+          <p>We looked for agencies that:</p>
           <ul>
-            <li>Name real consumer goods clients.</li>
-            <li>
-              Offer creative as a core service, not only media buying.
-            </li>
-            <li>Offer to help with both building the brand and driving sales.</li>
+            <li>Work with consumer goods brands you’d recognize.</li>
+            <li>Make the ads, rather than only buying the media.</li>
+            <li>Care about building the brand and driving sales.</li>
           </ul>
           <p>
-            Results below are the agencies’ own claims, ours included. We haven’t
-            audited them. Ask for the detail behind any number that matters to
-            your decision.
+            We left out strong media and Amazon agencies where creative is a
+            side service. Unless we link to another source, results are each
+            agency’s own claims, ours included, so ask for the detail behind any
+            number that matters to you.
           </p>
 
-          <h2 id="compare">The nine agencies compared</h2>
+          <h2 id="compare">The ten agencies compared</h2>
           <div className="blog-table-wrap" tabIndex={0} role="region" aria-label="Agency comparison">
             <table>
               <thead>
                 <tr>
                   <th scope="col">Agency</th>
                   <th scope="col">Best for</th>
-                  <th scope="col">Published budget or size</th>
+                  <th scope="col">Buys media?</th>
+                  <th scope="col">Clients include</th>
                 </tr>
               </thead>
               <tbody>
@@ -370,7 +585,8 @@ export default function AgenciesPost() {
                       <a href={`#${a.id}`}>{a.name}</a>
                     </th>
                     <td>{a.bestFor}</td>
-                    <td>{a.published}</td>
+                    <td>{a.media}</td>
+                    <td>{a.clients}</td>
                   </tr>
                 ))}
               </tbody>
@@ -383,6 +599,21 @@ export default function AgenciesPost() {
               <p>
                 <strong>Best for:</strong> {a.bestFor}
               </p>
+              {a.id === "paid-creative" && (
+                <figure className="blog-figure">
+                  <Image
+                    src="/birddogs_case_study_hero.jpg"
+                    alt="birddogs ad: a man loaded with beach gear steps over a sunbather while his cooler drips on them"
+                    width={1200}
+                    height={800}
+                    sizes="(max-width: 768px) 90vw, 720px"
+                  />
+                  <figcaption>
+                    From our work building{" "}
+                    <Link href="/birddogs">birddogs</Link>.
+                  </figcaption>
+                </figure>
+              )}
               <p>{a.what}</p>
               <p>{a.proof}</p>
               <p>
@@ -396,8 +627,11 @@ export default function AgenciesPost() {
 
           <h2 id="how-to-choose">How to choose the right one</h2>
           <p>
-            We’ve reviewed more than 3,000 videos from other agencies on behalf
-            of The Perfect Jean. These are the questions we’d ask before signing.
+            Part of our work with{" "}
+            <Link href="/the-perfect-jean">The Perfect Jean</Link> is helping them
+            make creative decisions across the agencies they work with. It’s
+            taught us what to look for in a partner. These are the questions we’d
+            ask before signing.
           </p>
           <ol>
             <li>
@@ -442,8 +676,8 @@ export default function AgenciesPost() {
           <div className="blog-cta">
             <h2>Think we might be a fit?</h2>
             <p>
-              We work with a limited number of men’s lifestyle brands. If that’s
-              you, let’s talk. If it isn’t, we hope this list points you to the
+              We work with a limited number of lifestyle brands. If that’s you,
+              let’s talk. If it isn’t, we hope this list points you to the
               right team.
             </p>
             <a

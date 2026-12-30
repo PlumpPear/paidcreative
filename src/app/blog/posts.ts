@@ -18,7 +18,7 @@ export const agenciesPost: Post = {
   slug: "best-brand-performance-marketing-agencies-consumer-goods",
   title: "The Best Brand and Performance Marketing Agencies for Consumer Goods (2027)",
   description:
-    "Nine agencies that build consumer brands and drive sales, compared by fit, proof, and published pricing. Plus how to choose one, from founders who hired agencies too.",
+    "Ten agencies that build consumer brands and drive sales, compared by fit and proof. Plus what the research says about splitting budget between brand and performance.",
   author: "Madison Hofmeester",
   published: "2026-12-30",
   updated: "2026-12-30",
