@@ -57,7 +57,7 @@ export default function Footer() {
               </Link>
             </li>
             <li>
-              <Link href="#" className="footer-link">
+              <Link href="/privacy" className="footer-link">
                 Privacy Policy
               </Link>
             </li>

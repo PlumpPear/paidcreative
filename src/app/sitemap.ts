@@ -9,6 +9,7 @@ const pages = [
   "/bluechew",
   "/the-perfect-jean",
   "/blog",
+  "/privacy",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
