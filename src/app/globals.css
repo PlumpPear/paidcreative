@@ -1416,6 +1416,13 @@ body {
   min-width: 0;
 }
 
+.blog-logo {
+  display: block;
+  width: 220px;
+  height: auto;
+  margin: 1.25rem 0;
+}
+
 .blog-figure {
   margin: 1.5rem 0;
 }

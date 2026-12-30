@@ -121,10 +121,10 @@ const agencies: Agency[] = [
     id: "harmon-brothers",
     name: "Harmon Brothers",
     site: "https://www.harmonbrothers.com/",
-    bestFor: "A funny hero ad that explains the product",
+    bestFor: "Products that take some explaining",
     media: "Not listed",
     clients: "Squatty Potty, Purple, Lume",
-    what: "A Provo, Utah studio that says it makes “ads that brand and sell.” If your product needs a demo and a laugh before people get it, this is the style you’re picturing.",
+    what: "A Provo, Utah studio that says it makes “ads that brand and sell.” Its best-known work turns awkward or complicated products into simple stories.",
     proof: (
       <>
         The agency says its ads have driven over $1 billion in sales. For Sash
@@ -161,7 +161,7 @@ const agencies: Agency[] = [
   },
   {
     id: "mischief",
-    name: "Mischief @ No Fixed Address",
+    name: "Mischief",
     site: "https://mischiefusa.com/work",
     bestFor: "Getting people to talk about your brand",
     media: "Through a sister agency",
@@ -279,7 +279,7 @@ const agencies: Agency[] = [
 const faqs = [
   {
     q: "What is the best agency for both brand and performance marketing?",
-    a: "It depends on your size and what’s holding you back. For lifestyle brands with large paid budgets, we’d put ourselves forward. For a launch or hero campaign, start with Raindrop or Harmon Brothers. For TV, look at Marketing Architects or Quirk Creative. For global consumer goods companies, look at VaynerMedia.",
+    a: "It depends on your size and what’s holding you back. For lifestyle brands with large paid budgets, we’d put ourselves forward. For a brand launch, start with Raindrop. For a product that takes some explaining, try Harmon Brothers. For TV, look at Marketing Architects or Quirk Creative. For global consumer goods companies, look at VaynerMedia.",
   },
   {
     q: "What’s the difference between brand and performance marketing?",
@@ -329,7 +329,8 @@ export default function AgenciesPost() {
             <strong>We’re on this list.</strong> Paid Creative wrote this guide,
             so it isn’t an independent review. The list isn’t ranked, nobody
             paid to be included, and we say when another agency is the better
-            choice.
+            choice. We also mention two media buying partners who may pay us a
+            referral fee. They’re listed separately and labeled.
           </aside>
 
           <p>
@@ -351,7 +352,10 @@ export default function AgenciesPost() {
               Creative
             </li>
             <li>
-              <strong>A launch or hero campaign:</strong> Raindrop or Harmon
+              <strong>A brand launch:</strong> Raindrop
+            </li>
+            <li>
+              <strong>Products that take some explaining:</strong> Harmon
               Brothers
             </li>
             <li>
@@ -520,37 +524,14 @@ export default function AgenciesPost() {
             site.
           </p>
 
-          <h3>How to find your own number</h3>
-          <ol>
-            <li>
-              Pause branded search and retargeting in a few regions. See how many
-              sales you actually lose.
-            </li>
-            <li>
-              Move 10% to 15% of your budget into broad, brand-led ads in some
-              regions and not others.
-            </li>
-            <li>
-              Run it for at least a quarter, and keep measuring after it ends.
-            </li>
-            <li>
-              Count new customers, Amazon, and retail sales, not only the ROAS on
-              your site.
-            </li>
-            <li>
-              If nothing moves in the short term, fix the ads before you add
-              money.
-            </li>
-          </ol>
           <p>
-            That last step matters most. A study of nearly 450 consumer goods
-            campaigns found that the creative itself drives{" "}
+            Whatever split you choose, the ads matter more. A study of nearly 450
+            consumer goods campaigns found that the creative itself drives{" "}
             <a href="https://www.circana.com/post/brand-loyalty-impact-on-sales">
               49% of the incremental sales from advertising
             </a>
-            . The split matters less than whether the ads are any good. The best
-            ones do both jobs: entertaining enough to remember, and clear enough
-            to buy from.
+            . The best ads do both jobs: entertaining enough to remember, and
+            clear enough to buy from.
           </p>
 
           <h2 id="how-we-chose">How we chose</h2>
@@ -596,6 +577,16 @@ export default function AgenciesPost() {
           {agencies.map((a) => (
             <section key={a.id} id={a.id} className="blog-agency">
               <h3>{a.name}</h3>
+              {a.id === "paid-creative" && (
+                <Image
+                  src="/paid-creative-logo.png"
+                  alt="Paid Creative logo"
+                  width={1001}
+                  height={354}
+                  sizes="220px"
+                  className="blog-logo"
+                />
+              )}
               <p>
                 <strong>Best for:</strong> {a.bestFor}
               </p>
@@ -625,43 +616,112 @@ export default function AgenciesPost() {
             </section>
           ))}
 
+          <h2 id="media-buying-partners">If you mainly need media buying</h2>
+          <p>
+            Sometimes the ads are fine and the ad account is the problem. These
+            are two performance agencies we refer brands to.{" "}
+            <strong>
+              We have referral relationships with both and may earn a fee if you
+              hire them,
+            </strong>{" "}
+            so we’ve kept them out of the ten above.
+          </p>
+          <ul>
+            <li>
+              <strong>
+                <a href="https://sweatpantsagency.com/" rel="sponsored">
+                  Sweat Pants Agency
+                </a>
+                :
+              </strong>{" "}
+              Runs Meta and Google ads, plus email and SMS, for DTC and
+              subscription brands. It says it’s built for brands doing $3M to
+              $100M+ and has managed more than $350M in ad spend.
+            </li>
+            <li>
+              <strong>
+                <a href="https://www.reachdigital.co/" rel="sponsored">
+                  Reach Digital
+                </a>
+                :
+              </strong>{" "}
+              A New York team that buys media on Meta, Google, TikTok, and
+              AppLovin, and runs TikTok Shop for brands. It says it makes more
+              than 500 ads a month.
+            </li>
+          </ul>
+
           <h2 id="how-to-choose">How to choose the right one</h2>
           <p>
             Part of our work with{" "}
             <Link href="/the-perfect-jean">The Perfect Jean</Link> is helping them
             make creative decisions across the agencies they work with. It’s
-            taught us what to look for in a partner. These are the questions we’d
-            ask before signing.
+            taught us what to look for in a partner.
           </p>
+
+          <h3>Know your own numbers first</h3>
+          <p>
+            These are the first things we ask a brand. If an agency pitches you
+            without asking them, it’s selling you a package, not a plan.
+          </p>
+          <ul>
+            <li>
+              <strong>Where is the business now?</strong> Your revenue, growth
+              rate, and margin decide what you can afford to pay for a customer.
+            </li>
+            <li>
+              <strong>What do you spend, and where?</strong> Break it down by
+              channel, with the return you’re getting from each one.
+            </li>
+            <li>
+              <strong>What do you need to change?</strong> “Better ads” is too
+              vague. “Lower our cost to win a new customer while we grow spend”
+              gives an agency something to hit.
+            </li>
+          </ul>
+
+          <h3>Then ask every agency these</h3>
           <ol>
             <li>
-              <strong>What’s actually broken?</strong> If your ads are tired, you
-              need creative. If good ads aren’t getting spend, you need media
-              help. Hire for the problem you have.
+              <strong>
+                What have you done for a brand like ours, at our size?
+              </strong>{" "}
+              Ask for two or three examples with the starting point, the result,
+              and how long it took. Logos on a website aren’t a track record.
             </li>
             <li>
-              <strong>Can I see ads that spent real money?</strong> Ask for the
-              ads that took the most spend, not the ones that won awards. Then
-              ask how long they lasted.
+              <strong>Can you show us the data?</strong> Ask to see spend, cost
+              per new customer, and results over time for specific ads. If client
+              details are private, they can hide the names. Be wary if all you
+              get is views, or a ROAS with no spend next to it.
             </li>
             <li>
-              <strong>Would I know whose ad this is with the logo covered?</strong>{" "}
-              This is the quickest test of brand work. If the ad could sell a
-              competitor’s product, it isn’t building your brand.
+              <strong>What’s working right now, and why?</strong> An expert can
+              show you ads that are winning this quarter and explain what makes
+              people buy. Listen for specifics about customers, not a list of
+              trends.
             </li>
             <li>
-              <strong>Who will work on my account?</strong> Meet them before you
-              sign. The people in the pitch are often not the people making the
-              ads.
+              <strong>What would you change in our account first?</strong> Give
+              them your real numbers. A strong answer names a problem, a test,
+              and what they expect to happen. If you’d hear the same answer at
+              any other brand, keep looking.
             </li>
             <li>
-              <strong>How will we judge new customers?</strong> Agree on one or
-              two numbers up front, such as new customer ROAS or CAC. Blended
-              results can hide ads that only reach people who already know you.
+              <strong>What failed, and what did you do next?</strong> Most ads
+              don’t win. You want a team that spots it quickly and learns from
+              it. Nobody who has spent real money has a perfect record.
             </li>
             <li>
-              <strong>What have you turned off?</strong> A good partner can
-              explain its losing ads as clearly as its winners.
+              <strong>Can we talk to a current client and a past one?</strong>{" "}
+              Ask both what got better, what didn’t, and whether they’d hire the
+              agency again.
+            </li>
+            <li>
+              <strong>Who does the work, and how will we judge it?</strong> Meet
+              the people who’ll be on your account. Then agree in writing on how
+              many ads you’ll get, which number matters most, and when you’ll
+              review it.
             </li>
           </ol>
 
