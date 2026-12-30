@@ -51,7 +51,7 @@ function AboutLetter() {
             So we built an agency we would&apos;ve hired, one that
             operates like an owner, not a vendor.
           </p>
-          <p>We&apos;re a hands-on, founder-led service.</p>
+          <p>We&apos;re a hands on founder led service.</p>
 
           <h2>Our approach</h2>
           <p>
