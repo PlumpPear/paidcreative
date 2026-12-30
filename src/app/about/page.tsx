@@ -16,13 +16,13 @@ function AboutLetter() {
             alt="Five smiling people in matching blue shirts stacked in a pile on the grass, with arrows pointing out Madison and Sam"
             width={1500}
             height={1000}
-            sizes="(max-width: 1040px) 100vw, 960px"
+            sizes="(max-width: 768px) 100vw, 680px"
             priority
           />
           <svg viewBox="0 0 1500 1000" aria-hidden="true">
-            <text x="40" y="150">Madison</text>
+            <text x="334" y="137" textAnchor="end">Madison</text>
             <path d="M352 116 C396 128 402 200 386 268 M363 238 L385 272 L414 246" />
-            <text x="40" y="335">Sam</text>
+            <text x="95" y="335" textAnchor="middle">Sam</text>
             <path d="M95 358 C100 410 145 432 212 426 M184 400 L216 426 L186 454" />
           </svg>
         </figure>
