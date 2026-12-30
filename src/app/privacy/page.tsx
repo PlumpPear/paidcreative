@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/privacy` },
 };
 
-const CONTACT_EMAIL = "madison@paidcreative.com";
+const CONTACT_EMAIL = "privacy@paidcreative.com";
 
 export default function PrivacyPolicy() {
   return (
