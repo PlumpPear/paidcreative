@@ -30,8 +30,7 @@ function Hero() {
       <div className="hero-content fade-in-up">
         <h1>
           Branded Lifestyle<br />
-          creative that <span className="hero-accent">scales</span><br />
-          <span className="hero-accent">your brand</span>
+          creative that <span className="hero-accent">scales</span>
         </h1>
         <p className="hero-description">
           Creative that builds your brand AND converts.
@@ -158,7 +157,7 @@ function Stats() {
     {
       value: "5",
       label: "Brands Scaled to $50M+",
-      description: "We’ve helped multiple apparel brands surpass $50M in annual revenue",
+      description: "We’ve helped multiple brands surpass $50M in annual revenue",
     },
   ];
 
