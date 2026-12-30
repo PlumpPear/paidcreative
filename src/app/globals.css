@@ -770,12 +770,12 @@ body {
 /* Per-page hero backgrounds (the default is used on /case-studies and /birddogs) */
 .casestudy-hero--bluechew {
   background: linear-gradient(var(--overlay), var(--overlay)),
-    url("/bluechew_case_study_hero_compressed.png") center / cover no-repeat;
+    url("/bluechew_case_study_hero.webp") center / cover no-repeat;
 }
 
 .casestudy-hero--tpj {
   background: linear-gradient(var(--overlay), var(--overlay)),
-    url("/TPJ_case_study_hero2_compressed.png") center / cover no-repeat;
+    url("/TPJ_case_study_hero2.webp") center / cover no-repeat;
 }
 
 /* Smaller hero title variant (used on /bluechew for long headlines) */
@@ -1106,7 +1106,7 @@ body {
   align-items: center;
   justify-content: center;
   background: linear-gradient(var(--overlay), var(--overlay)),
-    url("/birddogs_case_study_winter.png") center / cover no-repeat;
+    url("/birddogs_case_study_winter.webp") center / cover no-repeat;
   color: var(--color-white);
   text-align: center;
 }
