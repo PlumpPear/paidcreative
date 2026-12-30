@@ -2,6 +2,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useRef, useEffect } from "react";
+import BookingButton from "@/components/BookingButton";
+import StatItem from "@/components/StatItem";
+import { logos } from "@/lib/logos";
 
 function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -45,12 +48,12 @@ function Hero() {
 
 function TrustSection() {
   const clients = [
-    { name: "Birddogs", logo: "/birddogs_logo_1.png", height: 35 },
-    { name: "Poncho", logo: "/poncho_logo.png", height: 26 },
-    { name: "BlueChew", logo: "/bluechew_logo1.svg", height: 30 },
-    { name: "The Perfect Jean", logo: "/tpj_logo copy.png", height: 42 },
-    { name: "Stately", logo: "/stately_logo.png", height: 24 },
-    { name: "Diamond Cross Ranch", logo: "/DCR_Logo.png", height: 45 },
+    { name: "Birddogs", logo: logos.birddogs, height: 35 },
+    { name: "Poncho", logo: logos.poncho, height: 26 },
+    { name: "BlueChew", logo: logos.bluechew, height: 30 },
+    { name: "The Perfect Jean", logo: logos.perfectJean, height: 42 },
+    { name: "Stately", logo: logos.stately, height: 24 },
+    { name: "Diamond Cross Ranch", logo: logos.diamondCross, height: 45 },
   ];
 
   return (
@@ -68,8 +71,8 @@ function TrustSection() {
         <div className="logo-grid">
           {clients.map((client) => (
             <div key={client.name} className="client-logo">
-              <img
-                src={client.logo}
+              <Image
+                {...client.logo}
                 alt={client.name}
                 className="client-logo-img"
                 style={{ height: client.height }}
@@ -121,7 +124,13 @@ function Testimonials() {
           <div key={t.name} className="testimonial-card">
             <p className="quote">&ldquo;{t.quote}&rdquo;</p>
             <div className="author">
-              <img src={t.image} alt={t.name} className="author-image" />
+              <Image
+                src={t.image}
+                alt={t.name}
+                width={96}
+                height={96}
+                className="author-image"
+              />
               <div className="author-info">
                 <h4>{t.name}</h4>
                 <p>
@@ -170,11 +179,7 @@ function Stats() {
       </div>
       <div className="stats-grid">
         {stats.map((s) => (
-          <div key={s.label} className="stat-item">
-            <div className="stat-number">{s.value}</div>
-            <div className="stat-label">{s.label}</div>
-            <p className="stat-description">{s.description}</p>
-          </div>
+          <StatItem key={s.label} {...s} />
         ))}
       </div>
     </section>
@@ -187,9 +192,7 @@ function FinalCTA() {
       <div className="final-cta-content">
         <h2>Partner with us</h2>
         <p>We&apos;re a hands on founder led service.</p>
-        <a href="https://calendar.app.google/rrGjcCYtfnHjAqvz7" target="_blank" rel="noopener noreferrer" className="cta-button">
-          Schedule Strategy Session
-        </a>
+        <BookingButton>Schedule Strategy Session</BookingButton>
       </div>
     </section>
   );
