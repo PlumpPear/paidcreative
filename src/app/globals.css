@@ -485,6 +485,28 @@ body {
   background: var(--color-white);
   color: var(--color-black);
   text-align: center;
+  position: relative;
+  overflow: hidden;
+  /* Pigeon frame width: its "invisible wall" (66% across, halfway down)
+     lands on the headline's left edge, 3.35 font-sizes from center. */
+  --cta-heading: var(--text-display-md);
+  --pigeon-w: calc((50vw - 3.35 * var(--cta-heading)) / 0.66);
+  min-height: calc(var(--section-y) + var(--cta-heading) * 0.6 + var(--pigeon-w) * 0.37);
+}
+
+.cta-pigeon {
+  position: absolute;
+  left: calc(50vw - 3.35 * var(--cta-heading) - var(--pigeon-w) * 0.66);
+  top: calc(var(--section-y) + var(--cta-heading) * 0.6 - var(--pigeon-w) * 0.5);
+  width: var(--pigeon-w);
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+
+.cta-pigeon img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .final-cta-content {
@@ -1200,6 +1222,16 @@ body {
   .final-cta h2 {
     font-size: 2.8rem;
   }
+
+  /* Cap the pigeon; it no longer starts at the screen edge, so fade it in */
+  .final-cta {
+    --cta-heading: 2.8rem;
+    --pigeon-w: 1100px;
+  }
+
+  .cta-pigeon {
+    mask-image: linear-gradient(to right, transparent, #000 25%);
+  }
 }
 
 @media (max-width: 767px) and (orientation: portrait) {
@@ -1210,6 +1242,24 @@ body {
   .section-title,
   .final-cta h2 {
     font-size: calc(1.8 * 0.012 * min(100vh, 900px) + 1rem);
+  }
+}
+
+/* No room beside the headline: the pigeon walks on below the button */
+@media (max-width: 1100px) {
+  .final-cta {
+    min-height: 0;
+    padding-bottom: calc(4rem + min(48vw, 260px));
+  }
+
+  .cta-pigeon {
+    left: 0;
+    top: auto;
+    bottom: 0.5rem;
+    width: min(80vw, 430px);
+    aspect-ratio: 5 / 3;
+    display: flex;
+    align-items: flex-end;
   }
 }
 

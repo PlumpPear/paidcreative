@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useRef, useEffect } from "react";
 import BookingButton from "@/components/BookingButton";
+import CrashPigeon from "@/components/CrashPigeon";
 import StatItem from "@/components/StatItem";
 import { logos } from "@/lib/logos";
 
@@ -194,6 +195,7 @@ function FinalCTA() {
         <p>We&apos;re a hands on founder led service.</p>
         <BookingButton>Schedule Strategy Session</BookingButton>
       </div>
+      <CrashPigeon />
     </section>
   );
 }
