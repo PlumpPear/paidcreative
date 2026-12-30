@@ -71,8 +71,8 @@ const agencies: Agency[] = [
     id: "paid-creative",
     name: "Paid Creative (that’s us)",
     site: "/about",
-    bestFor: "Men’s lifestyle brands with large paid budgets",
-    published: "Brands spending $20M+ a year on paid ads",
+    bestFor: "Men’s lifestyle brands that want brand and sales from the same ads",
+    published: "8 and 9 figure brands",
     what: (
       <>
         We do creative strategy, ad production, and media buying for men’s
@@ -203,7 +203,7 @@ const agencies: Agency[] = [
 const faqs = [
   {
     q: "What is the best agency for both brand and performance marketing?",
-    a: "It depends on your size and your bottleneck. For men’s lifestyle brands with large paid budgets, we’d put ourselves forward. For a big campaign idea, start with Raindrop or Harmon Brothers. For global consumer goods companies, look at VaynerMedia. For retail media and Amazon, look at Tinuiti or Power Digital.",
+    a: "It depends on your size and your bottleneck. For men’s lifestyle brands, we’d put ourselves forward. For a big campaign idea, start with Raindrop or Harmon Brothers. For global consumer goods companies, look at VaynerMedia. For retail media and Amazon, look at Tinuiti or Power Digital.",
   },
   {
     q: "What’s the difference between brand and performance marketing?",
@@ -270,7 +270,7 @@ export default function AgenciesPost() {
           <h2 id="short-answer">The short answer</h2>
           <ul>
             <li>
-              <strong>Men’s lifestyle brands with large paid budgets:</strong>{" "}
+              <strong>Men’s lifestyle brands:</strong>{" "}
               Paid Creative
             </li>
             <li>
