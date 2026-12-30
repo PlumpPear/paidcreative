@@ -1,8 +1,7 @@
 // Single source of truth for blog posts. Add an entry here, then create
 // src/app/blog/<slug>/page.tsx with the article body.
 
-// The bare domain redirects to www, so canonical URLs use www.
-export const SITE_URL = "https://www.paidcreative.com";
+export { SITE_URL } from "@/lib/site";
 
 export type Post = {
   slug: string;

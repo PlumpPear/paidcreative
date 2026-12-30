@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE_URL } from "@/app/blog/posts";
+import { SITE_URL } from "@/lib/site";
 
 const image = { url: `${SITE_URL}/opengraph-image.png`, width: 1200, height: 630 };
 

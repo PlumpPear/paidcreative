@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
-import { posts, SITE_URL } from "./blog/posts";
+import { SITE_URL } from "@/lib/site";
+import { posts } from "./blog/posts";
 
 const pages = [
   "",

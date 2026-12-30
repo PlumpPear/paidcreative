@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BookingButton from "./BookingButton";
 
 export default function Footer() {
   return (
@@ -11,14 +12,7 @@ export default function Footer() {
             marketing and brand growth. We help 8 and 9-figure brands build
             diversified creative portfolios.
           </p>
-          <a
-            href="https://calendar.app.google/rrGjcCYtfnHjAqvz7"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="cta-button"
-          >
-            Get Started
-          </a>
+          <BookingButton>Get Started</BookingButton>
         </div>
         <div className="footer-column">
           <h4>Company</h4>

@@ -3,7 +3,7 @@ import { Analytics } from "@vercel/analytics/next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
-import { SITE_URL } from "./blog/posts";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const siteTitle = "Paid Creative — Branded Lifestyle Creative That Scales";

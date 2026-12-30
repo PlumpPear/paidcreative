@@ -124,40 +124,6 @@ body {
   pointer-events: auto;
 }
 
-.nav-links {
-  display: flex;
-  gap: var(--gap);
-  list-style: none;
-}
-
-.nav-link {
-  text-decoration: none;
-  color: var(--color-black);
-  font-size: 0.8rem;
-  font-weight: 500;
-  transition: color var(--transition);
-  position: relative;
-}
-
-.nav-link::after {
-  content: "";
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 0;
-  height: 2px;
-  background: var(--color-blue);
-  transition: width var(--transition);
-}
-
-.nav-link:hover {
-  color: var(--color-blue);
-}
-
-.nav-link:hover::after {
-  width: 100%;
-}
-
 /* ── Hero ── */
 .hero {
   min-height: 100vh;
@@ -330,10 +296,6 @@ body {
   opacity: 1;
 }
 
-.trust-section .section-title {
-  color: var(--color-white);
-}
-
 /* ── Testimonials ── */
 .testimonials {
   padding: var(--section-y) var(--gutter);
@@ -344,10 +306,6 @@ body {
 .testimonials .section-header {
   text-align: center;
   margin-bottom: 4rem;
-}
-
-.testimonials .section-label {
-  color: var(--color-text-subtle);
 }
 
 .testimonials-grid {
@@ -476,10 +434,6 @@ body {
 
 .stats .section-header {
   text-align: center;
-}
-
-.stats .section-title strong {
-  color: var(--color-blue);
 }
 
 .stats-grid {
@@ -740,14 +694,6 @@ body {
   text-transform: none;
 }
 
-.about-pullquote {
-  font-style: italic;
-  color: var(--color-on-dark);
-  border-left: 3px solid var(--color-white);
-  padding-left: 1.25rem;
-  margin: 1.5rem 0;
-}
-
 .about-signoff {
   margin-top: 3rem;
 }
@@ -821,20 +767,15 @@ body {
   margin-bottom: 3rem;
 }
 
-/* /bluechew hero background image */
-.casestudy-hero--casestudies {
-  background: linear-gradient(var(--overlay), var(--overlay)),
-    url("/birddogs_case_study_hero.jpg") center / cover no-repeat;
-}
-
+/* Per-page hero backgrounds (the default is used on /case-studies and /birddogs) */
 .casestudy-hero--bluechew {
   background: linear-gradient(var(--overlay), var(--overlay)),
-    url("/bluechew_case_study_hero_compressed.png") center / cover no-repeat;
+    url("/bluechew_case_study_hero.webp") center / cover no-repeat;
 }
 
 .casestudy-hero--tpj {
   background: linear-gradient(var(--overlay), var(--overlay)),
-    url("/TPJ_case_study_hero2_compressed.png") center / cover no-repeat;
+    url("/TPJ_case_study_hero2.webp") center / cover no-repeat;
 }
 
 /* Smaller hero title variant (used on /bluechew for long headlines) */
@@ -1082,33 +1023,12 @@ body {
   text-align: center;
 }
 
-.casestudy-results .section-title {
-  color: var(--color-white);
-}
-
 .casestudy-results-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: var(--gap);
   max-width: var(--content-mid);
   margin: 0 auto;
-}
-
-.casestudy-stat-item {
-  text-align: center;
-  padding: 3rem 2rem;
-  background: var(--color-raised);
-  border-left: 4px solid var(--color-blue);
-  transition: all var(--transition);
-}
-
-.casestudy-stat-item:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-lift);
-}
-
-.casestudy-results-grid--four {
-  grid-template-columns: repeat(4, 1fr);
 }
 
 /* ── Testimonial Pull Quote ── */
@@ -1162,11 +1082,6 @@ body {
   color: var(--color-text-subtle);
 }
 
-.casestudy-testimonial-info .company {
-  color: var(--color-blue);
-  font-weight: 500;
-}
-
 /* ── Contact CTA (updated) ── */
 .casestudy-contact-label {
   font-size: var(--text-xs);
@@ -1191,7 +1106,7 @@ body {
   align-items: center;
   justify-content: center;
   background: linear-gradient(var(--overlay), var(--overlay)),
-    url("/birddogs_case_study_winter.png") center / cover no-repeat;
+    url("/birddogs_case_study_winter.webp") center / cover no-repeat;
   color: var(--color-white);
   text-align: center;
 }
@@ -1209,7 +1124,7 @@ body {
 }
 
 @media (max-width: 1024px) {
-  .casestudy-results-grid--four {
+  .casestudy-results-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -1232,8 +1147,7 @@ body {
     font-size: 1.25rem;
   }
 
-  .casestudy-results-grid,
-  .casestudy-results-grid--four {
+  .casestudy-results-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1307,10 +1221,6 @@ body {
 }
 
 @media (max-width: 768px) {
-  .nav-links {
-    gap: 1.5rem;
-  }
-
   .testimonials-grid {
     grid-template-columns: 1fr;
   }
