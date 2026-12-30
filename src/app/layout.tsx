@@ -38,9 +38,10 @@ const organizationSchema = {
   logo: `${SITE_URL}/paid-creative-pigeon-logo.png`,
   description:
     "Branded lifestyle creative agency offering creative strategy, video production, and media buying for consumer brands.",
+  sameAs: ["https://www.linkedin.com/company/paid-creative/"],
   founder: [
-    { "@type": "Person", name: "Sam Hodgman" },
     { "@type": "Person", name: "Madison Hofmeester" },
+    { "@type": "Person", name: "Sam Hodgman" },
   ],
 };
 
