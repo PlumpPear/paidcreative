@@ -329,8 +329,7 @@ export default function AgenciesPost() {
             <strong>We’re on this list.</strong> Paid Creative wrote this guide,
             so it isn’t an independent review. The list isn’t ranked, nobody
             paid to be included, and we say when another agency is the better
-            choice. We also mention two media buying partners who may pay us a
-            referral fee. They’re listed separately and labeled.
+            choice.
           </aside>
 
           <p>
@@ -615,41 +614,6 @@ export default function AgenciesPost() {
               </p>
             </section>
           ))}
-
-          <h2 id="media-buying-partners">If you mainly need media buying</h2>
-          <p>
-            Sometimes the ads are fine and the ad account is the problem. These
-            are two performance agencies we refer brands to.{" "}
-            <strong>
-              We have referral relationships with both and may earn a fee if you
-              hire them,
-            </strong>{" "}
-            so we’ve kept them out of the ten above.
-          </p>
-          <ul>
-            <li>
-              <strong>
-                <a href="https://sweatpantsagency.com/" rel="sponsored">
-                  Sweat Pants Agency
-                </a>
-                :
-              </strong>{" "}
-              Runs Meta and Google ads, plus email and SMS, for DTC and
-              subscription brands. It says it’s built for brands doing $3M to
-              $100M+ and has managed more than $350M in ad spend.
-            </li>
-            <li>
-              <strong>
-                <a href="https://www.reachdigital.co/" rel="sponsored">
-                  Reach Digital
-                </a>
-                :
-              </strong>{" "}
-              A New York team that buys media on Meta, Google, TikTok, and
-              AppLovin, and runs TikTok Shop for brands. It says it makes more
-              than 500 ads a month.
-            </li>
-          </ul>
 
           <h2 id="how-to-choose">How to choose the right one</h2>
           <p>
