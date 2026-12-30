@@ -10,6 +10,23 @@ function AboutLetter() {
           We&apos;re founders who built the agency we wish we had.
         </p>
 
+        <figure className="about-photo">
+          <Image
+            src="/paid_creative_team.jpg"
+            alt="Five smiling people in matching blue shirts stacked in a pile on the grass, with arrows pointing out Madison and Sam"
+            width={1500}
+            height={1000}
+            sizes="(max-width: 1040px) 100vw, 960px"
+            priority
+          />
+          <svg viewBox="0 0 1500 1000" aria-hidden="true">
+            <text x="40" y="150">Madison</text>
+            <path d="M352 116 C396 128 402 200 386 268 M363 238 L385 272 L414 246" />
+            <text x="40" y="335">Sam</text>
+            <path d="M95 358 C100 410 145 432 212 426 M184 400 L216 426 L186 454" />
+          </svg>
+        </figure>
+
         <div className="about-body">
           <p>
             Paid Creative is run by Sam and Madison, Co-Founder and CMO of{" "}

@@ -680,6 +680,42 @@ body {
   font-style: normal;
 }
 
+.about-photo {
+  position: relative;
+  left: 50%;
+  width: min(960px, calc(100vw - 2 * var(--gutter)));
+  margin: 2.5rem 0 3rem;
+  transform: translateX(-50%);
+}
+
+.about-photo img,
+.about-photo svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about-photo svg {
+  position: absolute;
+  inset: 0;
+}
+
+.about-photo text {
+  font-family: var(--font-display);
+  font-size: 84px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  fill: var(--color-white);
+}
+
+.about-photo path {
+  fill: none;
+  stroke: var(--color-blue);
+  stroke-width: 9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .about-body {
   font-family: var(--font-body);
   font-size: var(--text-base);
