@@ -384,13 +384,24 @@ export default function AgenciesPost() {
           <h3>Performance alone can fool you</h3>
           <ul>
             <li>
-              <strong>Reported returns can be wrong.</strong> eBay’s standard
-              analysis said its paid search ads returned over 1,400%. When
-              researchers ran a controlled experiment,{" "}
-              <a href="https://faculty.haas.berkeley.edu/stadelis/BNT_ECMA_rev.pdf">
-                the real return was -63%
+              <strong>Platforms can misjudge their own ads.</strong> Agency Common
+              Thread Collective{" "}
+              <a href="https://commonthreadco.com/pages/q1-2026-channel-mix-benchmark">
+                studied 299 DTC brands in early 2026
               </a>
-              . Many of those shoppers were coming anyway.
+              . Meta retargeting reported a 5.88x return, but its real impact was
+              closer to 3.53x. Meta prospecting, where most of the money went, was
+              the reverse: 1.83x reported and 2.07x real. Retargeting still
+              returned more, but the gap was much smaller than it looked.
+            </li>
+            <li>
+              <strong>Last-click misses most of the picture.</strong> Researchers
+              from Northwestern and Meta compared{" "}
+              <a href="https://www.nber.org/papers/w35044">
+                2,226 Meta ad experiments
+              </a>{" "}
+              with standard 7-day last-click reporting. Last-click explained only
+              19% of the difference in what campaigns really delivered per dollar.
             </li>
             <li>
               <strong>Adidas learned this the hard way.</strong> Its global media
