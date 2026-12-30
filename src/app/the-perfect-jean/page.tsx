@@ -228,7 +228,7 @@ function Testimonial() {
           become a swiss army knife on our creative team. We needed a TV commercial,
           they shot one. We needed 500 product shots touched up? They handled it. We
           needed to push agencies on script and creator quality? They stepped in.
-          Sorta like the friend who &ldquo;has a a guy for it.&rdquo; They just get
+          Sorta like the friend who &ldquo;has a guy for it.&rdquo; They just get
           stuff done and WELL.&rdquo;
         </blockquote>
         <div className="casestudy-testimonial-author">
