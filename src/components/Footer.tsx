@@ -52,6 +52,11 @@ export default function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/blog" className="footer-link">
+                Blog
+              </Link>
+            </li>
+            <li>
               <Link href="#" className="footer-link">
                 Privacy Policy
               </Link>
