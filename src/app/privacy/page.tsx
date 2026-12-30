@@ -32,7 +32,8 @@ export default function PrivacyPolicy() {
           <ul>
             <li>You can read this site without telling us who you are.</li>
             <li>
-              We count visits with a tool that doesn&rsquo;t use cookies.
+              We measure visits with Vercel and Google Analytics. Google
+              Analytics uses cookies for most visitors.
             </li>
             <li>
               We learn who you are only if you book a call or email us.
@@ -43,10 +44,19 @@ export default function PrivacyPolicy() {
           <h2>What we collect</h2>
           <h3>When you visit</h3>
           <p>
-            We use Vercel Web Analytics to see how the site is used. It records
-            the page you viewed, the site that sent you, your approximate
-            location, and your device type, browser, and operating system. It
-            doesn&rsquo;t use cookies. We see totals, not a profile of you.
+            We use Vercel Web Analytics and Google Analytics to see how the site
+            is used. They record the pages you view, the site that sent you, your
+            approximate location, and your device type, browser, and operating
+            system. Google Analytics also records actions such as scrolling and
+            clicking a link to book a call.
+          </p>
+          <p>
+            Vercel&rsquo;s tool doesn&rsquo;t use cookies. Google Analytics sets
+            cookies that tell visits apart and can last up to two years. If you
+            visit from the European Economic Area, the United Kingdom, or
+            Switzerland, we turn those cookies off, and Google receives only
+            limited, cookieless data. We&rsquo;ve turned off Google
+            Analytics&rsquo; advertising features.
           </p>
           <p>
             Like any website, ours also receives your IP address when your
@@ -71,10 +81,22 @@ export default function PrivacyPolicy() {
 
           <h2>Videos and other outside services</h2>
           <p>
-            Some pages use services run by Google. When you open one, Google
+            Our pages use services run by Google. When a page loads one, Google
             receives your IP address and basic browser details:
           </p>
           <ul>
+            <li>
+              <strong>Google Analytics:</strong> every page uses it to measure
+              visits. See{" "}
+              <a
+                href="https://policies.google.com/technologies/partner-sites"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                how Google uses information from sites like ours
+              </a>
+              .
+            </li>
             <li>
               <strong>YouTube:</strong> our case study pages include YouTube
               videos. YouTube can set cookies when those pages load, even if you
@@ -135,7 +157,16 @@ export default function PrivacyPolicy() {
             local privacy regulator.
           </p>
           <p>
-            You can block or delete cookies in your browser settings. We
+            You can block or delete cookies in your browser settings, or opt out
+            of Google Analytics with{" "}
+            <a
+              href="https://tools.google.com/dlpage/gaoptout"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google&rsquo;s browser add-on
+            </a>
+            . We
             don&rsquo;t track you across other sites, so our site works the same
             whether or not your browser sends a &ldquo;Do Not Track&rdquo;
             signal.

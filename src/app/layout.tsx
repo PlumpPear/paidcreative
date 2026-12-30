@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { SITE_URL } from "./blog/posts";
 import "./globals.css";
 
@@ -67,6 +68,7 @@ export default function RootLayout({
         {children}
         <Footer />
         <Analytics />
+        <GoogleAnalytics />
       </body>
     </html>
   );
