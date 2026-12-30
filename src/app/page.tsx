@@ -186,7 +186,7 @@ function FinalCTA() {
     <section className="final-cta">
       <div className="final-cta-content">
         <h2>Partner with us</h2>
-        <p>We&apos;re a hands-on, founder-led service.</p>
+        <p>We&apos;re a hands on founder led service.</p>
         <a href="https://calendar.app.google/rrGjcCYtfnHjAqvz7" target="_blank" rel="noopener noreferrer" className="cta-button">
           Schedule Strategy Session
         </a>
