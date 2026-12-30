@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { SITE_URL } from "./blog/posts";
 import "./globals.css";
 
 const siteTitle = "Paid Creative — Branded Lifestyle Creative That Scales";
@@ -9,13 +10,13 @@ const siteDescription =
   "Improve Meta ROAS in 2 weeks through better creative and a merchandising focused account structure.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://paidcreative.com"),
+  metadataBase: new URL(SITE_URL),
   title: siteTitle,
   description: siteDescription,
   openGraph: {
     title: siteTitle,
     description: siteDescription,
-    url: "https://paidcreative.com",
+    url: SITE_URL,
     siteName: "Paid Creative",
     type: "website",
   },
@@ -24,6 +25,23 @@ export const metadata: Metadata = {
     title: siteTitle,
     description: siteDescription,
   },
+};
+
+// Tells search engines and AI tools who runs the site.
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": `${SITE_URL}/#organization`,
+  name: "Paid Creative",
+  legalName: "Paid Creative LLC",
+  url: SITE_URL,
+  logo: `${SITE_URL}/paid-creative-pigeon-logo.png`,
+  description:
+    "Branded lifestyle creative agency offering creative strategy, video production, and media buying for consumer brands.",
+  founder: [
+    { "@type": "Person", name: "Sam Hodgman" },
+    { "@type": "Person", name: "Madison Hofmeester" },
+  ],
 };
 
 export default function RootLayout({
@@ -40,6 +58,10 @@ export default function RootLayout({
         />
       </head>
       <body className="antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
         <Header />
         {children}
         <Footer />

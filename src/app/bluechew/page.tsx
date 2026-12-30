@@ -1,4 +1,11 @@
-"use client";
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = pageMetadata(
+  "/bluechew",
+  "BlueChew Case Study: Branded Comedy Ads | Paid Creative",
+  "How Paid Creative made branded comedy ads for BlueChew that ranked in its top 10 for spend and purchases within a week, competing with UGC and offer ads.",
+);
 
 function Hero() {
   return (

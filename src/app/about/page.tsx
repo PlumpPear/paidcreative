@@ -1,5 +1,12 @@
-"use client";
+import type { Metadata } from "next";
 import Image from "next/image";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = pageMetadata(
+  "/about",
+  "About Paid Creative | Sam Hodgman & Madison Hofmeester",
+  "Sam and Madison helped build birddogs from $0 to $50M. Their agency, Paid Creative, handles creative strategy, ad production, and media buying for DTC brands.",
+);
 
 function AboutLetter() {
   return (

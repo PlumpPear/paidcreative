@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { formatDate, posts, SITE_URL } from "./posts";
+import { pageMetadata } from "@/lib/seo";
+import { formatDate, posts } from "./posts";
 
-export const metadata: Metadata = {
-  title: "Blog | Paid Creative",
-  description:
-    "Notes on brand, performance creative, and paid advertising for consumer brands.",
-  alternates: { canonical: `${SITE_URL}/blog` },
-};
+export const metadata: Metadata = pageMetadata(
+  "/blog",
+  "Blog | Paid Creative",
+  "Notes on brand, performance creative, and paid advertising for consumer brands.",
+);
 
 export default function Blog() {
   return (

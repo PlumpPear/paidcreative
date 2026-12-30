@@ -1,4 +1,11 @@
-"use client";
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = pageMetadata(
+  "/birddogs",
+  "birddogs Case Study: $0 to $50M in 5 Years | Paid Creative",
+  "How Paid Creative's founders helped take birddogs from $0 to $50M in annual revenue in five years, with no outside funding and more than 10,000 ads.",
+);
 
 function Hero() {
   return (

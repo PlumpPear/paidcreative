@@ -1,4 +1,11 @@
-"use client";
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = pageMetadata(
+  "/the-perfect-jean",
+  "The Perfect Jean Creative Strategy Case Study | Paid Creative",
+  "How Paid Creative leads creative strategy and reviews every ad from 5 to 7 agencies for The Perfect Jean, raising quality while helping lower CPAs.",
+);
 
 function Hero() {
   return (

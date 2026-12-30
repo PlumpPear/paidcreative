@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import { SITE_URL } from "../blog/posts";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy | Paid Creative",
-  description:
-    "What information the Paid Creative website collects, who handles it, and how to reach us about it.",
-  alternates: { canonical: `${SITE_URL}/privacy` },
-};
+export const metadata: Metadata = pageMetadata(
+  "/privacy",
+  "Privacy Policy | Paid Creative",
+  "What information the Paid Creative website collects, who handles it, and how to reach us about it.",
+);
 
 const CONTACT_EMAIL = "privacy@paidcreative.com";
 

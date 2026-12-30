@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = pageMetadata(
+  "/case-studies",
+  "DTC Ad Creative Case Studies | Paid Creative",
+  "See how Paid Creative's founders scaled birddogs to $50M, made top-spending ads for BlueChew, and led creative across agencies for The Perfect Jean.",
+);
 
 function Hero() {
   return (
