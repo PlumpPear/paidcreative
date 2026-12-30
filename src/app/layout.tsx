@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
 
-const siteTitle = "Paid Creative — Men's Lifestyle Creative That Scales";
+const siteTitle = "Paid Creative — Branded Lifestyle Creative That Scales";
 const siteDescription =
   "Improve Meta ROAS in 2 weeks through better creative and a merchandising focused account structure.";
 

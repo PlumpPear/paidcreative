@@ -29,7 +29,7 @@ function Hero() {
       <div className="hero-overlay" />
       <div className="hero-content fade-in-up">
         <h1>
-          Men&apos;s Lifestyle<br />
+          Branded Lifestyle<br />
           creative that <span className="hero-accent">scales</span><br />
           <span className="hero-accent">your brand</span>
         </h1>
@@ -59,7 +59,7 @@ function TrustSection() {
       <div className="trust-content">
         <div className="section-header">
           <h2 className="section-title">
-            We help <strong>Men&apos;s Lifestyle brands</strong> build<br />
+            We help <strong>Lifestyle brands</strong> build<br />
             highly diversified creative portfolios
           </h2>
           <p className="section-subtitle">
@@ -158,7 +158,7 @@ function Stats() {
     {
       value: "5",
       label: "Brands Scaled to $50M+",
-      description: "We’ve helped multiple men’s apparel brands surpass $50M in annual revenue",
+      description: "We’ve helped multiple apparel brands surpass $50M in annual revenue",
     },
   ];
 
