@@ -206,7 +206,7 @@ const agencies: Agency[] = [
     bestFor: "Testing a high volume of social ads",
     media: "Yes",
     clients: "Allbirds, AG1, Birdies",
-    what: "A performance creative agency that runs strategy, production, and media in one workflow, from UGC to broadcast. It’s the most performance-led pick here.",
+    what: "A performance creative agency that runs strategy, production, and media in one workflow, from UGC to broadcast.",
     proof: (
       <>
         Footwear brand Birdies finished{" "}
@@ -221,16 +221,25 @@ const agencies: Agency[] = [
       "you need a brand platform first, or you spend less than about $250K a month. That’s who Ready Set says it’s built for.",
   },
   {
-    id: "zambezi",
-    name: "Zambezi",
-    site: "https://www.zmbz.com/work",
-    bestFor: "Food, sports, and outdoor brands that want one team",
+    id: "common-thread",
+    name: "Common Thread Collective",
+    site: "https://commonthreadco.com/",
+    bestFor: "DTC brands that want growth tied to a profit forecast",
     media: "Yes",
-    clients: "Liquid I.V., Traeger, TaylorMade",
-    what: "A Los Angeles-area agency with creative, production, and media buying under one roof. That setup makes it easier to plan brand and sales work together.",
-    proof:
-      "The client list is a strong match for consumer goods, and also includes Quest Nutrition and The Honest Company. We didn’t find sales results on its site, so ask for them.",
-    lookElsewhere: "you want to see published numbers before you take a call.",
+    clients: "The Normal Brand, Salud, Sun Day Red",
+    what: "A Southern California ecommerce agency that forecasts your profit, then runs the ads to hit it. It buys Meta, Google, and TikTok Shop ads, and makes creator videos and branded ads. It’s the most performance-led pick here.",
+    proof: (
+      <>
+        Across its clients, it reports{" "}
+        <a href="https://commonthreadco.com/pages/prophit-engine">
+          33% year-over-year revenue growth
+        </a>{" "}
+        and 42% growth in contribution margin. It also publishes useful research,
+        including the 299-brand study above.
+      </>
+    ),
+    lookElsewhere:
+      "you need a brand identity or a big campaign idea first. Its creative is built to win customers through paid social.",
   },
   {
     id: "wpromote",
@@ -338,8 +347,8 @@ export default function AgenciesPost() {
             you what every ad sold, but the ads could belong to anyone.
           </p>
           <p>
-            This guide covers ten agencies that work on both, plus what the
-            research says about how to balance the two. We’ve seen this from both
+            This guide covers ten agencies across brand and performance, plus
+            what the research says about how to balance the two. We’ve seen this from both
             sides: we built a consumer brand ourselves before we started an
             agency.
           </p>
@@ -368,8 +377,12 @@ export default function AgenciesPost() {
               <strong>High-volume social testing:</strong> Ready Set
             </li>
             <li>
-              <strong>One team for everything:</strong> Zambezi, Wpromote and
-              Giant Spoon, or VaynerMedia for global companies
+              <strong>Growth tied to a profit forecast:</strong> Common Thread
+              Collective
+            </li>
+            <li>
+              <strong>One team for everything:</strong> Wpromote and Giant
+              Spoon, or VaynerMedia for global companies
             </li>
           </ul>
 
@@ -384,8 +397,8 @@ export default function AgenciesPost() {
           <h3>Performance alone can fool you</h3>
           <ul>
             <li>
-              <strong>Platforms can misjudge their own ads.</strong> Agency Common
-              Thread Collective{" "}
+              <strong>Platforms can misjudge their own ads.</strong> Common Thread
+              Collective, an agency on this list,{" "}
               <a href="https://commonthreadco.com/pages/q1-2026-channel-mix-benchmark">
                 studied 299 DTC brands in early 2026
               </a>
@@ -434,8 +447,8 @@ export default function AgenciesPost() {
               .
             </li>
             <li>
-              <strong>Ads that don’t sell now rarely sell later.</strong> In 55
-              year-long TV tests, ads that lifted sales in year one had roughly
+              <strong>Ads that don’t sell now rarely sell later.</strong> In a
+              1995 study of 55 year-long TV tests, ads that lifted sales in year one had roughly
               double that impact once the next two years were counted. Ads that
               did nothing in year one{" "}
               <a href="https://ideas.repec.org/a/inm/ormksc/v14y1995i3_supplementpg133-g140.html">
@@ -549,7 +562,7 @@ export default function AgenciesPost() {
           <ul>
             <li>Work with consumer goods brands you’d recognize.</li>
             <li>Make the ads, rather than only buying the media.</li>
-            <li>Care about building the brand and driving sales.</li>
+            <li>Are strong at building brands, driving sales, or both.</li>
           </ul>
           <p>
             We left out strong media and Amazon agencies where creative is a
