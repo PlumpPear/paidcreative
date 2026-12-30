@@ -44,7 +44,7 @@ function AboutLetter() {
             So we built an agency we would&apos;ve hired, one that
             operates like an owner, not a vendor.
           </p>
-          <p>We&apos;re a hands-on, founder-lead service.</p>
+          <p>We&apos;re a hands-on, founder-led service.</p>
 
           <h2>Our approach</h2>
           <p>
@@ -56,7 +56,7 @@ function AboutLetter() {
           <h2>Who we work with</h2>
           <p>
             We take on a limited number of partners so we can stay deeply
-            involved. If you&apos;re a DTC brand spending more than $20M+
+            involved. If you&apos;re a DTC brand spending more than $10M+
             annually on paid advertising and looking to improve your creative
             team, send us a note.
           </p>
